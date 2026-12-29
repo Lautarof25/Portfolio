@@ -53,6 +53,16 @@ const aboutInfo = {
 const certificatesInfo = {
     "info": [
         {
+            "title": "Google Data Analytics Professional Certificate(v.3)",
+            "institution": "Google/Coursera",
+            "thumbnail": "c58e4f2c-0af3-44f9-a647-adca3bfd9c71",
+            "hours": 151,
+            "date": "2026-12-29",
+            "year": "2026",
+            "category": "H. Skill",
+            "link": "https://www.credly.com/badges/923cf6e6-024c-4650-ac35-5f01d0ffeed4",
+        },
+        {
             "title": "Google IA",
             "institution": "Google",
             "thumbnail": "56bfbfe2-9289-419b-acff-f8c94d8835b1",
