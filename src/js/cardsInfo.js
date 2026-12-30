@@ -53,6 +53,16 @@ const aboutInfo = {
 const certificatesInfo = {
     "info": [
         {
+            "title": "Data Analytics con Python",
+            "institution": "Talento Tech",
+            "thumbnail": "43b9f9fc-c6c3-466b-8341-b858b7ebc77b",
+            "hours": 80,
+            "date": "2026-12-04",
+            "year": "2026",
+            "category": "Prog.",
+            "link": "https://openbadgefactory.com/obv3/credentials/1271ef1c255e2e2e807511c9d0b913aa51411769",
+        },
+        {
             "title": "Google Data Analytics Professional Certificate(v.3)",
             "institution": "Google/Coursera",
             "thumbnail": "c58e4f2c-0af3-44f9-a647-adca3bfd9c71",
